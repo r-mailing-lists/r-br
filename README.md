@@ -24,4 +24,4 @@ Fetching a month of that history again (`tools/update.sh 2013-05`) would bring t
 
 ## Viewer
 
-Browse these archives at [r-mailing-lists.thecoatlessprofessor.com](https://r-mailing-lists.thecoatlessprofessor.com/lists/r-br/)
+Browse these archives at [archives.rstats.dev](https://archives.rstats.dev/lists/r-br/)
